@@ -1,0 +1,11 @@
+﻿# requirements-lock.txt (seed). Обновите через pip freeze > requirements-lock.txt.
+# На данном этапе содержит верхнеуровневые зависимости проекта.
+PyQt6
+Pillow
+pydantic
+PyYAML
+pytest
+pytest-qt
+ruff
+black
+isort
